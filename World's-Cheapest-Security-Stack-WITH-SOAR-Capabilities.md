@@ -107,31 +107,10 @@ Below is a matrix showing the interactions between the tools in the stack:
 
 ---
 
-## SOAR Stack Tool Relationships
+## SOAR Stack Tool Relationships Visualization
 
-```mermaid
-graph TD;
-    Ansible --> Suricata;
-    Ansible --> Wazuh;
-    Ansible --> CrowdSec;
-    Ansible --> PythonPowerShell;
-    Ansible --> Jenkins;
-    
-    Suricata --> Wazuh;
-    Suricata --> CrowdSec;
-    Suricata --> Grafana;
-    
-    Wazuh --> Grafana;
-    Wazuh --> CrowdSec;
-    Wazuh --> PythonPowerShell;
-    
-    CrowdSec --> Ansible;
-    
-    PythonPowerShell --> Ansible;
-    PythonPowerShell --> Jenkins;
-    
-    Jenkins --> Ansible;
 
+```WORK IN PROGRESS```
 
 ## Explanation of the Visualization:
 
