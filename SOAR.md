@@ -49,7 +49,7 @@ SOAR platforms typically consist of three main components:
 # Top SOAR Tools Today
 Several vendors dominate the SOAR market, each offering unique capabilities. Below are some of the top SOAR tools widely used by security teams today:
 
-## 1. Splunk SOAR (formerly Phantom)
+## 1. [[Splunk SOAR]] (formerly Phantom)
 
 ### Overview:
 
@@ -63,7 +63,7 @@ Automation: Extensive library of pre-built actions for automating tasks such as 
 Visualization: Visual playbook editor for easy creation of workflows.
 Collaboration: Centralized incident management with collaboration tools.
 
-## 2. Palo Alto Networks Cortex XSOAR
+## 2. Palo Alto Networks Cortex [[XSOAR]]
 
 ### Overview:
 
@@ -77,7 +77,7 @@ Marketplace: Access to an extensive marketplace with integrations, connectors, a
 Case Management: Incident tracking and case management for end-to-end response tracking.
 Machine Learning: Utilizes machine learning to assist in incident prioritization and response.
 
-## 3. IBM Security QRadar SOAR (formerly Resilient)
+## 3. IBM Security [[QRadar SOAR]] (formerly Resilient)
 
 ### Overview:
 
@@ -91,7 +91,7 @@ Integration with QRadar: Tight integration with IBM’s QRadar SIEM for unified 
 Incident Timelines: Tracks the full lifecycle of an incident, allowing teams to assess response efficacy.
 Runbook Automation: Automates various stages of the incident response process.
 
-## 4. Swimlane
+## 4. [[Swimlane]]
 
 ### Overview:
 
@@ -105,7 +105,7 @@ Playbook Flexibility: Allows for deep customization of automated playbooks to fi
 Dashboarding and Reporting: Comprehensive reporting and dashboards to monitor SOC performance.
 Scalability: Designed to support large-scale SOC environments and automate thousands of alerts.
 
-## 5. D3 Security
+## 5. [[D3 Security]]
 
 ### Overview:
 
