@@ -107,28 +107,33 @@ Below is a matrix showing the interactions between the tools in the stack:
 
 ---
 
-## Visualizing the Stack
+## SOAR Stack Tool Relationships
 
-%% Venn Diagram representing tool overlap in the SOAR Stack
-venn
-    title SOAR Stack Venn Diagram
-    A [Ansible]
-    B [Suricata]
-    C [Wazuh]
-    D [Grafana]
-    E [CrowdSec]
-    F [Python/PowerShell]
-    G [Jenkins]
+```mermaid
+graph TD;
+    Ansible --> Suricata;
+    Ansible --> Wazuh;
+    Ansible --> CrowdSec;
+    Ansible --> PythonPowerShell;
+    Ansible --> Jenkins;
+    
+    Suricata --> Wazuh;
+    Suricata --> CrowdSec;
+    Suricata --> Grafana;
+    
+    Wazuh --> Grafana;
+    Wazuh --> CrowdSec;
+    Wazuh --> PythonPowerShell;
+    
+    CrowdSec --> Ansible;
+    
+    PythonPowerShell --> Ansible;
+    PythonPowerShell --> Jenkins;
+    
+    Jenkins --> Ansible;
 
-    A [[Ansible]] intersects with B, C, E, F, G
-    B [[Suricata]] intersects with A, C, E, D
-    C [[Wazuh]] intersects with A, B, E, D, F
-    D [[Grafana]] intersects with B, C
-    E [[CrowdSec]] intersects with A, B, C
-    F [[Python/PowerShell]] intersects with A, C, G
-    G [[Jenkins]] intersects with A, F
 
-## Explanation of the Venn Diagram:
+## Explanation of the Visualization:
 
 - **Ansible** overlaps with **Suricata**, **Wazuh**, **CrowdSec**, **Python/PowerShell**, and **Jenkins** because it orchestrates automation and response actions across all of these tools.
   
