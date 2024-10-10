@@ -127,3 +127,28 @@ Below is a matrix showing the interactions between the tools in the stack:
 - **Python/PowerShell** overlaps with **Ansible**, **Wazuh**, and **Jenkins** because it's used for custom incident response tasks and automations.
   
 - **Jenkins** overlaps with **Ansible** and **Python/PowerShell** because it automates playbook testing, deployments, and script updates for incident response.
+
+[[Directory Structure - WCSS]]
+[[Ansible - inventory]]
+[[Ansible - hosts.ini]]
+[[Ansible - response_playbook.yml]]
+[[Ansible - setup_playbook.yml]]
+[[Ansible - ansible.cfg]]
+
+[[Suricata - suricata.yaml]]
+[[Suricata - custom.rules]]
+
+[[Wazuh - ossec.conf]]
+[[Wazuh - custom_rules.xml]]
+
+[[Grafana - grafana.ini]]
+
+[[CrowdSec - config.yaml]]
+[[CrowdSec - mycollection.yaml]]
+
+[[Scripts Dir - incident_response.py]]
+[[Scripts Dir - resonse_script.ps1]]
+
+[[Jenikins - Jenkinsfile]]
+
+[[Logs - response.log]]
