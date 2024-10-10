@@ -11,19 +11,19 @@ SOAR platforms typically consist of three main components:
 
 * Orchestration: This involves coordinating workflows between different security tools, technologies, and teams. SOAR platforms can connect various systems like SIEMs (Security Information and Event Management), firewalls, endpoint detection systems, threat intelligence feeds, and others. This ensures that when an alert is raised, the appropriate tools and systems work together automatically to respond.
 
-** Example: If a SIEM generates an alert for a phishing email, the SOAR platform might automatically trigger an orchestration workflow that involves isolating the affected endpoint, querying the email gateway for similar emails, and updating firewalls to block associated IP addresses.
+> Example: If a SIEM generates an alert for a phishing email, the SOAR platform might automatically trigger an orchestration workflow that involves isolating the affected endpoint, querying the email gateway for similar emails, and updating firewalls to block associated IP addresses.
 
 * Automation: Automation within SOAR focuses on reducing manual, repetitive tasks by allowing pre-defined workflows or playbooks to be executed automatically. These workflows are often triggered by specific types of security events or alerts. Automation helps to improve response times, consistency, and accuracy by removing the need for human intervention in routine operations.
 
-** Example: Automating malware detection could include steps such as isolating the infected machine, blocking the network connection, removing the malicious file, and then updating the incident ticket—all done without manual intervention.
+> Example: Automating malware detection could include steps such as isolating the infected machine, blocking the network connection, removing the malicious file, and then updating the incident ticket—all done without manual intervention.
 
 * Incident Response: Incident response in SOAR involves managing the entire lifecycle of a security event, from detection through resolution and reporting. SOAR platforms provide centralized dashboards and incident tracking capabilities that allow security teams to track progress and coordinate responses across all stakeholders.
 
-** Example: The SOAR system could manage the full process of responding to a ransomware attack, including gathering information on the affected endpoints, coordinating remediation across IT and security teams, and logging every action for post-incident analysis.
+> Example: The SOAR system could manage the full process of responding to a ransomware attack, including gathering information on the affected endpoints, coordinating remediation across IT and security teams, and logging every action for post-incident analysis.
 
 * Threat Intelligence: SOAR systems often integrate threat intelligence feeds that help security teams contextualize security alerts. By correlating events with global threat data, SOAR platforms enable analysts to prioritize incidents based on real-time threat intelligence.
 
-** Example: When a suspicious file is detected, SOAR can automatically cross-reference the file hash with threat intelligence sources like VirusTotal, Proofpoint, or CrowdStrike to determine if it's known malware.
+> Example: When a suspicious file is detected, SOAR can automatically cross-reference the file hash with threat intelligence sources like VirusTotal, Proofpoint, or CrowdStrike to determine if it's known malware.
 
 
 ***
